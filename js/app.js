@@ -122,11 +122,11 @@ function initContributionAccordion() {
   const contributionTriggers = document.querySelectorAll(".contribution-trigger");
   contributionTriggers.forEach((trigger) => {
     trigger.addEventListener("click", () => {
-      const item = trigger.parentElement;
+      const item = trigger.closest(".contribution-item");
       item.classList.toggle("active");
-      const span = trigger.querySelector(".contribution-icon");
-      if (span) {
-        span.textContent = item.classList.contains("active") ? "-" : "+";
+      const icon = trigger.querySelector(".contribution-icon");
+      if (icon) {
+        icon.textContent = item.classList.contains("active") ? "−" : "+";
       }
     });
   });

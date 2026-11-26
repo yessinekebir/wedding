@@ -850,7 +850,8 @@ img {
   width: 100%;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
+  gap: 1rem;
   padding: 1.5rem 0;
   background: none;
   border: none;
@@ -868,10 +869,13 @@ img {
 
 .contribution-icon {
   display: inline-block;
-  font-size: 1.5rem;
+  font-size: 2rem;
   transition: transform 0.5s ease-out;
-  min-width: 24px;
+  min-width: 32px;
   text-align: center;
+  flex-shrink: 0;
+  font-weight: 300;
+  color: var(--color-gold);
 }
 
 .contribution-item.active .contribution-icon {
@@ -882,10 +886,12 @@ img {
   max-height: 0;
   overflow: hidden;
   transition: max-height 0.5s ease-out;
+  padding: 0;
 }
 
 .contribution-item.active .contribution-content {
-  max-height: 500px;
+  max-height: 800px;
+  padding: 1.5rem 0;
 }
 
 .gift-details {
