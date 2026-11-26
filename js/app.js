@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initNavbarScroll();
   initCountdown();
   initFAQ();
+  initContributionAccordion();
   initFlipCards();
 });
 
@@ -110,6 +111,20 @@ function initFAQ() {
       const item = trigger.parentElement;
       item.classList.toggle("active");
       const span = trigger.querySelector(".faq-icon");
+      if (span) {
+        span.textContent = item.classList.contains("active") ? "-" : "+";
+      }
+    });
+  });
+}
+
+function initContributionAccordion() {
+  const contributionTriggers = document.querySelectorAll(".contribution-trigger");
+  contributionTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const item = trigger.parentElement;
+      item.classList.toggle("active");
+      const span = trigger.querySelector(".contribution-icon");
       if (span) {
         span.textContent = item.classList.contains("active") ? "-" : "+";
       }
