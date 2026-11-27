@@ -21,7 +21,6 @@ document.addEventListener("DOMContentLoaded", () => {
   initNavbarScroll();
   initCountdown();
   initFAQ();
-  initContributionAccordion();
   initFlipCards();
 });
 
@@ -113,20 +112,6 @@ function initFAQ() {
       const span = trigger.querySelector(".faq-icon");
       if (span) {
         span.textContent = item.classList.contains("active") ? "-" : "+";
-      }
-    });
-  });
-}
-
-function initContributionAccordion() {
-  const contributionTriggers = document.querySelectorAll(".contribution-trigger");
-  contributionTriggers.forEach((trigger) => {
-    trigger.addEventListener("click", () => {
-      const item = trigger.closest(".contribution-item");
-      item.classList.toggle("active");
-      const icon = trigger.querySelector(".contribution-icon");
-      if (icon) {
-        icon.textContent = item.classList.contains("active") ? "−" : "+";
       }
     });
   });
