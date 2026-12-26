@@ -946,6 +946,16 @@ img {
   margin: calc(-1 * var(--spacing-sm)) 0 var(--spacing-md);
 }
 
+.rsvp-deadline {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--color-navy);
+  margin-bottom: var(--spacing-md);
+}
+
 .meal-list {
   display: grid;
   grid-template-columns: 1fr 1fr;

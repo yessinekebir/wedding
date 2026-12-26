@@ -72,6 +72,8 @@ const translations = {
     "rsvp.allergies": "Intolleranze o Allergie",
     "rsvp.allergiesPlaceholder": "es. x1 Glutine, x1 Lattosio...",
     "rsvp.message": "Messaggio per gli sposi (Opzionale)",
+    "rsvp.confirmDeadline":
+      "Ti preghiamo di inviare la tua risposta entro il 10 giugno.",
     "rsvp.submit": "Invia",
     "rsvp.submitting": "Invio in corso...",
     "rsvp.success":
@@ -177,6 +179,7 @@ const translations = {
     "rsvp.allergies": "Intolerances or Allergies",
     "rsvp.allergiesPlaceholder": "e.g. x1 Gluten, x1 Lactose...",
     "rsvp.message": "Message for the couple (Optional)",
+    "rsvp.confirmDeadline": "Please send us your response by June 10.",
     "rsvp.submit": "Send",
     "rsvp.submitting": "Sending...",
     "rsvp.success":
