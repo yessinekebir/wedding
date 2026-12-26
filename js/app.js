@@ -49,7 +49,7 @@ function initNavbarScroll() {
 }
 
 function initCountdown() {
-  const countdownDate = new Date("June 26, 2027 18:00:00").getTime();
+  const countdownDate = new Date("June 26, 2027 17:30:00").getTime();
   const countdownEl = document.getElementById("countdown");
 
   if (!countdownEl) return;
